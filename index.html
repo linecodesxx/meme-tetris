@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>line-tetris</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="info">
+        <span class="title">LINE TETRIS</span>
+        <div>
+          <span class="score">score: </span>
+          <span id="score-value">0</span>
+        </div>
+        <div class="controls-hint">
+          <span>← → move</span>
+          <span>↓ fast drop</span>
+          <span>↑ rotate</span>
+        </div>
+      </div>
+      <button id="pause-btn" class="pause-btn" aria-label="Pause"></button>
+      <div class="mobile-controls">
+        <button id="rotate-btn" class="rotate-btn" aria-label="Rotate"></button>
+        <button id="drop-btn" class="drop-btn" aria-label="Fast drop"></button>
+      </div>
+      <div id="game-shell"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
